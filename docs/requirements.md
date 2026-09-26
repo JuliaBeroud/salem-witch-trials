@@ -5,6 +5,7 @@
 - Home
 - Videos
 - Texts
+- Vocab
 
 ## Required Features
 
@@ -16,7 +17,6 @@
 - Sources/citations
 
 ## Possible Future Features
-
 - Search
 - Category filtering
 - Timeline
