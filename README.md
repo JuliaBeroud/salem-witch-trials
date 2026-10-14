@@ -6,7 +6,8 @@ Library of videos and texts all pertaining to the salem witch trials
 - Home
 - Videos
 - Texts
-- About
+- Vocab
+- Student Examples
 
 ## Project
 
