@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
 /* Salem Witch Trials Color Palette */
 :root {
     --darkest: #1A1423;
@@ -12,7 +14,7 @@
 body {
     margin: 0;
     background-color: var(--light);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Source Sans 3", Arial, sans-serif;
     color: var(--darkest);
 }
 
@@ -36,6 +38,11 @@ h1 {
     text-align: center;
     font-size: 42px;
     margin-bottom: 15px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 48px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
 }
 
 /* Section titles */
@@ -46,10 +53,25 @@ h2 {
     font-size: 28px;
     margin-top: 20px;
     margin-bottom: 25px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+
+h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+
+    color: #372549;
+
+    font-size: 24px;
+    font-weight: 600;
 }
 
 /* Paragraphs */
 p {
+    font-family: "Source Sans 3", Arial, sans-serif;
+    
     line-height: 1.6;
     font-size: 17px;
 }
@@ -59,6 +81,10 @@ nav {
     background-color: var(--dark-purple);
     padding: 18px;
     text-align: center;
+
+    border-top: 1px solid #774C60;
+    border-bottom: 2px solid #774C60;
+
 
     box-shadow: 0 2px 8px rgba(26, 20, 35, 0.25);
 }
@@ -76,6 +102,9 @@ nav a {
     border: 1px solid transparent;
     border-radius: 8px;
 
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-weight: 600;
+
     transition: background-color 0.2s ease,
         border-color 0.2s ease,
         transform 0.2s ease;
@@ -83,7 +112,7 @@ nav a {
 
 /* Navigation hover */
 nav a:hover {
-    background-color: var(--dark-purple);
+    background-color: var(--darkest);
     border-color: var(--accent);
 
     transform: translateY(-1px);
@@ -181,6 +210,12 @@ article h3 {
     color: var(--dark-purple);
     margin-top: 0;
     margin-bottom: 15px;
+
+    min-height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 article a {
@@ -195,8 +230,6 @@ article a {
 
     border: 2px solid var(--dark-purple);
     border-radius: 8px;
-
-    margin-top: auto;
 
 }
 
@@ -271,4 +304,101 @@ dd {
 
 main h2:first-child {
     margin-top: 0;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    align-items: center;
+}
+
+.image-grid img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+
+    border-radius: 8px;
+    border: 1px solid #774C60;
+}
+
+.speak-button {
+    background: none;
+    border: none;
+    padding: 4px;
+    margin-left: 6px;
+
+    cursor: pointer;
+    color: #774C60;
+}
+
+.speak-button svg {
+    width: 18px;
+    height: 18px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.speak-button:hover {
+    color: #B75D69;
+}
+
+.citation {
+    font-size: 14px;
+    line-height: 1.4;
+
+    color: #774C60;
+
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.copy-citation {
+    background-color: var(--light);
+
+    color: #372549;
+
+    border: 1px solid var(--dark-purple);
+    border-radius: 6px;
+
+    padding: 6px 10px;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.copy-citation:hover {
+    color: var(--light);
+    background-color: var(--plum);
+    border: 1px solid var(--dark-purple);
+}
+
+.citation-note {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+
+    text-align: center;
+
+    font-size: 15px;
+    line-height: 1.5;
+
+    color: #774C60;
+
+    font-style: italic;
+}
+
+.welcome-text {
+    max-width: 1100px;
+
+    margin: 0 auto 40px auto;
+
+    text-align: center;
+    line-height: 1.6;
 }
